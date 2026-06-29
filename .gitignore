@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.vibe/
+.superpowers/
+.worktrees/
+docs/superpowers/
+docs/xhs-assets/
+docs/xiaohongshu-*.md
+scripts/generate-xhs-*.py
+*.log
+*.DS_Store

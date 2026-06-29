@@ -1,0 +1,13 @@
+export type AgentState =
+  | 'IDLE'
+  | 'SESSION_START'
+  | 'LOAD_CONFIG'
+  | 'LOAD_MEMORY'
+  | 'BUILD_CONTEXT'
+  | 'MODEL_TURN'
+  | 'HANDLE_TOOL_CALL'
+  | 'TOOL_EXECUTION'
+  | 'VERIFY'
+  | 'REPAIR_IF_FAILED'
+  | 'FINAL_SUMMARY'
+  | 'SESSION_END';

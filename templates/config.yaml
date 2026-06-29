@@ -1,0 +1,21 @@
+version: 1
+model:
+  provider: openaiCompat
+  name: deepseek-chat
+  baseUrl: https://api.deepseek.com
+  apiKeyEnv: DEEPSEEK_API_KEY
+  maxTokens: 8192
+  temperature: 0.2
+  stream: true
+fallbackModels: []
+workspace:
+  root: .
+  respectGitignore: true
+  vibeIgnoreFile: .vibeignore
+  maxFileBytes: 200000
+  maxReadLines: 600
+  allowSymlinks: false
+  denyFiles:
+    - .env
+    - .env.*
+    - .git/**

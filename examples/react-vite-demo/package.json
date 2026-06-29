@@ -1,0 +1,7 @@
+{
+  "name": "react-vite-demo",
+  "type": "module",
+  "scripts": {
+    "test": "node src/App.test.js"
+  }
+}

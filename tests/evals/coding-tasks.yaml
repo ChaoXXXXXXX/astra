@@ -1,0 +1,51 @@
+tasks:
+  - id: node-null-login
+    repo: examples/node-express-demo
+    mode: act
+    prompt: Fix login when username is null and add a test.
+    verify: npm test
+  - id: node-add-validation
+    repo: examples/node-express-demo
+    mode: act
+    prompt: Reject blank usernames.
+    verify: npm test
+  - id: python-null-login
+    repo: examples/python-fastapi-demo
+    mode: act
+    prompt: Fix login when username is None and add a test.
+    verify: pytest
+  - id: python-trim
+    repo: examples/python-fastapi-demo
+    mode: act
+    prompt: Ensure login trims whitespace.
+    verify: pytest
+  - id: react-title-empty
+    repo: examples/react-vite-demo
+    mode: act
+    prompt: Make title handle empty names.
+    verify: npm test
+  - id: react-title-format
+    repo: examples/react-vite-demo
+    mode: act
+    prompt: Add punctuation to the title output and update tests.
+    verify: npm test
+  - id: spring-null-login
+    repo: examples/springboot-bug-demo
+    mode: act
+    prompt: Fix AuthService.login null username behavior.
+    verify: mvn test
+  - id: spring-blank-login
+    repo: examples/springboot-bug-demo
+    mode: act
+    prompt: Reject blank username in AuthService.
+    verify: mvn test
+  - id: trace-export
+    repo: .
+    mode: plan
+    prompt: Run a plan-only inspection and export the trace.
+    verify: pnpm test
+  - id: rollback-patch
+    repo: .
+    mode: act
+    prompt: Apply a small patch, create a checkpoint, and rollback.
+    verify: pnpm test

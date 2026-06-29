@@ -1,0 +1,60 @@
+{
+  "name": "astra-cli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local coding agent runtime with tools, permissions, sessions, MCP, plugins, sandboxing, and a terminal workbench.",
+  "type": "module",
+  "bin": {
+    "astra": "./dist/index.js",
+    "vibe": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli/index.ts",
+    "vibe": "node dist/index.js",
+    "build": "tsup src/cli/index.ts --format esm --dts --sourcemap --clean --external typescript",
+    "smoke:deepseek": "tsx scripts/deepseek-smoke.ts",
+    "smoke:deepseek-agent": "tsx scripts/deepseek-agent-smoke.ts",
+    "smoke:custom-tools": "tsx scripts/custom-tools-smoke.ts",
+    "smoke:install": "tsx scripts/install-smoke.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "commander": "^14.0.2",
+    "diff": "^8.0.2",
+    "execa": "^9.6.0",
+    "fast-glob": "^3.3.3",
+    "ignore": "^7.0.5",
+    "ink": "^7.1.0",
+    "ora": "^9.0.0",
+    "picocolors": "^1.1.1",
+    "pino": "^10.1.0",
+    "prompts": "^2.4.2",
+    "react": "^19.2.7",
+    "typescript": "^5.9.3",
+    "yaml": "^2.8.1",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/diff": "^7.0.2",
+    "@types/node": "^24.10.1",
+    "@types/prompts": "^2.4.9",
+    "@types/react": "^19.2.17",
+    "@typescript-eslint/eslint-plugin": "^8.48.0",
+    "@typescript-eslint/parser": "^8.48.0",
+    "eslint": "^9.39.1",
+    "prettier": "^3.6.2",
+    "tsup": "^8.5.1",
+    "tsx": "^4.20.6",
+    "vitest": "^4.0.13"
+  },
+  "packageManager": "pnpm@11.7.0"
+}

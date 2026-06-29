@@ -1,0 +1,7 @@
+{
+  "name": "node-express-demo",
+  "type": "module",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
